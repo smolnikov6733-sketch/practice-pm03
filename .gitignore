@@ -1,0 +1,8 @@
+*.iso
+*.vdi
+*.vmdk
+*.ova
+*.log
+*.tmp
+.env
+secrets*
